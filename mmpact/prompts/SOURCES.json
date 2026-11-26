@@ -1,0 +1,15 @@
+{
+  "note": "SHA-256 of the packaged prompt files. The instruction text sent to the model is identical to the paper experiments.",
+  "sha256": {
+    "mmpact/common.txt": "852f4bf0c04a879785fc8be381bf4d3faed1e2061ae63e0a8bf6ac6da40ba9eb",
+    "mmpact/final_multimodal.txt": "db0beaa8396f8f1ef6f9a39e1cc190799ac412176be4f466bafe748699705487",
+    "mmpact/multimodal.txt": "b9c2d1c69881fea20fead26ff177444c4fdf1fa38a9574d047c77e0446e9c2fe",
+    "mmpact/profile.json": "70f8309e8c61be23033c63122c2519b1b3891f3bc0f97493299999b78e067f43",
+    "qa/final.txt": "eef9774ff7b3737678422149f59dab42c3c0a80fb072be6fa70240f3f26989e1",
+    "qa/system.txt": "9614accb18199527c723fd133dd34f43dea12127a27719b0f279d214d9026a6a",
+    "text_only/common.txt": "91fce6cde1457007d8628569713c46a8a3b80367098aa95e01ec5a81d60286b1",
+    "text_only/final.txt": "db0beaa8396f8f1ef6f9a39e1cc190799ac412176be4f466bafe748699705487",
+    "text_only/profile.json": "50d4a28b3e4924db86f86ce3e5ea735fefd13ee0f6f52b5befc76c6a22229499",
+    "text_only/text.txt": "6e3392a60a592b1633168ff3f8c52bf44af4dde14c1aa22570a5c2cce5e23051"
+  }
+}

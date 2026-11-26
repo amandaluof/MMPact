@@ -1,0 +1,1 @@
+Answer the question using the original task instruction and the supplied trajectory summary. Do not continue the task. Return only one option label: A, B, C, or D.

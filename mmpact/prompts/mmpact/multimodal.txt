@@ -1,0 +1,54 @@
+Return only a Markdown summary. If you select images, interleave their
+references with the text.
+Text can explicitly and compactly express selected facts and chronology, but only
+preserves what is described; appearance, spatial relationships, dense content, and
+fine details may be costly or unreliable to express fully in words. Images can
+preserve visible information beyond the written description, but consume visual
+tokens and do not by themselves explain their role in the history. Text and image
+costs add together; a short image reference does not imply a low image cost.
+Explain what object and historical state each image belongs to; place its reference
+beside the relevant passage. Avoid redundant image selections.
+A text-only summary is equally valid; no image count or operation frequency
+is required.
+Do not wrap the summary in JSON or a code fence.
+
+For each retained image, the available forms are the full image, a downscaled
+full image, an ROI crop, or a downscaled ROI crop. A full image preserves overall
+layout and relationships across regions, but its cost includes irrelevant regions.
+An ROI crop retains the selected region at its supplied pixel resolution and can
+reduce visual cost by removing image area; it loses everything outside that region,
+potentially including labels, surrounding context, or cross-region relationships.
+Cropping does not enlarge pixels or recover details absent from the source.
+Downscaling reduces width and height and can reduce visual cost while preserving
+broad appearance and layout, but small text and fine details may become unreadable
+or indistinguishable. A downscaled ROI crop reduces both the retained image area
+and its resolution, potentially lowering visual cost further than cropping alone
+while preserving the selected region's broad appearance and layout. It loses
+outside context and may also lose fine details inside the region. A crop with
+scaling is cropped first and then downscaled.
+
+Decide whether to include images based on their expected usefulness and cost
+within the overall budget. Choose text, images, crop regions, and scaling
+jointly to preserve the most useful information, considering the cost and
+information loss of each representation.
+
+Copy the complete image ID exactly from an input label `Image id: frame_NNN`,
+including the `frame_` prefix and all leading zeros. For example, if
+the input contains `Image id: frame_014`, write `![caption](source:frame_014)`.
+Use only supplied image IDs; never use a bare number such as `source:14`.
+
+Use one of these forms:
+![caption](source:frame_NNN)
+![caption](source:frame_NNN?scale=P)
+![caption](source:frame_NNN?crop=x1,y1,x2,y2)
+![caption](source:frame_NNN?crop=x1,y1,x2,y2&scale=P)
+
+Replace frame_NNN with a supplied image ID and coordinates with actual values.
+Crop coordinates are relative integers from 0 to 1000 on both axes, independent of the
+image resolution: (0,0) is the top-left corner and (1000,1000) is the bottom-right corner,
+the same scale as the coordinates in the recorded actions. Use x1 < x2 and y1 < y2.
+Keep crops within 0-1000 and retain necessary labels and context. Scale P is an integer
+percentage from 1 to 100 applied to both the width and the height of the full image or
+crop, so the aspect ratio is preserved; never exceed 100. Omit crop for the full image;
+omit scale for native resolution. Use one-line
+captions without square brackets. Do not claim to have inspected the resulting crops.

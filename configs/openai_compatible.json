@@ -1,0 +1,15 @@
+{
+  "base_url": "https://YOUR-ENDPOINT/v1",
+  "api_key_env": "MMPACT_API_KEY",
+  "model": "YOUR-VISION-LANGUAGE-MODEL",
+  "temperature": 1.0,
+  "timeout_seconds": 3600,
+  "extra_body": {},
+  "count_tokens": false,
+  "summary": {
+    "max_output_tokens": 32768
+  },
+  "qa": {
+    "max_output_tokens": 16384
+  }
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmpact"
+version = "0.1.0"
+description = "Autonomous multimodal context compaction for LLM agents, with the TraVQA benchmark pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10", "huggingface_hub>=0.23"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+mmpact = "mmpact.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mmpact*"]
+
+[tool.setuptools.package-data]
+mmpact = ["prompts/*/*.txt", "prompts/*/*.json", "prompts/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

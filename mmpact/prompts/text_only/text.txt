@@ -1,0 +1,5 @@
+Return only a Markdown summary containing text.
+Within the requested overall budget, preserve as much useful information
+as possible. Consider the text cost and the information lost when
+details are omitted or compressed.
+Do not wrap the summary in JSON or a code fence.

@@ -1,0 +1,4 @@
+Summarize the history above for later user instructions.
+Overall summary budget level: {text_detail_level}.
+{detail_instruction}
+Return only a Markdown summary.

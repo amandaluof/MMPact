@@ -1,0 +1,9 @@
+{
+  "protocol": "text_only",
+  "detail_instructions": {
+    "minimal": "Preserve as much useful information as possible within a very small overall summary budget.",
+    "concise": "Preserve as much useful information as possible within a small overall summary budget.",
+    "detailed": "Preserve as much useful information as possible within a moderate overall summary budget.",
+    "comprehensive": "Preserve as much useful information as possible within a large overall summary budget."
+  }
+}
